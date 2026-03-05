@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+
+# Model weights
+*.pt
+*.onnx
+
+# Dataset
+data/
+
+# Training outputs
+runs/
+outputs/
+reports/
+
+# Build files
+build/
+dist/
+
+# PyInstaller
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
